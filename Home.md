@@ -5,6 +5,6 @@ Welcome to the httpr wiki!
 - [httpr-interceptor-header](https://github.com/RecuencoJones/httpr-interceptor-header)
 - httpr-interceptor-param
 - httpr-interceptor-basic-auth
-- httpr-provider-xhr
+- [httpr-provider-xhr](https://github.com/RecuencoJones/httpr-provider-xhr)
 - httpr-provider-fetch
 - httpr-provider-node
