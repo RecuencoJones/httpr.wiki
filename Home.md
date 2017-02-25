@@ -1,0 +1,10 @@
+Welcome to the httpr wiki!
+
+# Plugins
+
+- [httpr-interceptor-header](https://github.com/RecuencoJones/httpr-interceptor-header)
+- httpr-interceptor-param
+- httpr-interceptor-basic-auth
+- httpr-provider-xhr
+- httpr-provider-fetch
+- httpr-provider-node
