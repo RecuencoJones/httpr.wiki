@@ -7,4 +7,4 @@ Welcome to the httpr wiki!
 - httpr-interceptor-basic-auth
 - [httpr-provider-xhr](https://github.com/RecuencoJones/httpr-provider-xhr)
 - httpr-provider-fetch
-- httpr-provider-node
+- [httpr-provider-node-request](https://github.com/RecuencoJones/httpr-provider-node-request)
